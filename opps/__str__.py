@@ -5,7 +5,7 @@ class Student:
         self.age=age
         
     def  __str__(self):
-        print(f"name:{self.name}age:{self.age}")
+        retrun f"name:{self.name}age:{self.age}"
          
 s1=Student("gowtham",18)
 
