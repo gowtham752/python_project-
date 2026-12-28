@@ -5,7 +5,7 @@ class Student:
         self.age=age
         
     def  __repr__(self):
-        retrun(f"name:{self.name}age:{self.age}")
+        retrun f"name:{self.name}age:{self.age}"
          
 s1=Student("gowtham",18)
 
